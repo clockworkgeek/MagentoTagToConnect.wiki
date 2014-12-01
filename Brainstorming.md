@@ -7,3 +7,5 @@
 - Run automatically.  There is no client-side post-tag hook in git.  Perhaps pre-deploy since that is the intention of making a permanent change.
 - Email package instead of leaving it buried in a directory tree.
 - Print all values to be copied to Connect.  There is no way to auto-submit.
+- `-q` and `-v` options for quiet and verbose.  `getopts` makes this easy but simultaneously makes other arguments hard to spot.
+- `--git-dir` option so current dir doesn't have to be in project root for script to work.
