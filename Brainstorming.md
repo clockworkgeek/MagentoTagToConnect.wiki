@@ -9,3 +9,4 @@
 - Print all values to be copied to Connect.  There is no way to auto-submit.
 - `-q` and `-v` options for quiet and verbose.  `getopts` makes this easy but simultaneously makes other arguments hard to spot.
 - `--git-dir` option so current dir doesn't have to be in project root for script to work.
+- Handle multiple licenses from composer.json.  Accept first recognised license code when an array is given.
