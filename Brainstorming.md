@@ -10,4 +10,4 @@
 - `-q` and `-v` options for quiet and verbose.  `getopts` makes this easy but simultaneously makes other arguments hard to spot.
 - `--git-dir` option so current dir doesn't have to be in project root for script to work.
 - Handle multiple licenses from composer.json.  Accept first recognised license code when an array is given.
-- Read `extra.map` from composer, see [`getMap()`](https://github.com/clockworkgeek/MagentoTagToConnect/blob/master/src/Clockworkgeek/TagToConnect/Package.php#L100-L125).
+- Read `extra.map` from composer, see [`getMap()`](https://github.com/clockworkgeek/MagentoTagToConnect/blob/master/src/Clockworkgeek/TagToConnect/Package.php#L191-L216).
